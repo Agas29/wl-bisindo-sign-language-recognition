@@ -1,0 +1,3 @@
+model,protocol,params,test_acc,test_f1_macro,test_f1_weighted,test_top5_acc,train_time_sec,inference_ms_per_video
+Bi-LSTM,split_sd,863396,97.8125,97.7997,97.7997,99.6875,13.17,1.4856
+Bi-LSTM,split_si,863396,37.8125,33.9635,33.9635,72.8125,5.1,3.2471

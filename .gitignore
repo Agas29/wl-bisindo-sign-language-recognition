@@ -1,0 +1,32 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+
+# Dataset mentah & hasil ekstraksi fitur besar (simpan di Google Drive / tarik via Kaggle API di Colab)
+data/
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar.gz
+*.npy
+
+# Model checkpoints & cache lokal (simpan model final di results/; abaikan duplikat di checkpoints/)
+checkpoints/*.pt
+checkpoints/*.npz
+*.task
+*.pth
+*.h5
+*.keras
+*.ckpt
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

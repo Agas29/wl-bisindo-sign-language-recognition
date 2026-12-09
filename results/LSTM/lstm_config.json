@@ -1,0 +1,11 @@
+{
+  "model_name": "LSTM_Baseline",
+  "input_size": 258,
+  "hidden_size": 128,
+  "num_layers": 2,
+  "num_classes": 32,
+  "dropout": 0.3,
+  "bidirectional": false,
+  "sequence_length": 30,
+  "seed": 42
+}

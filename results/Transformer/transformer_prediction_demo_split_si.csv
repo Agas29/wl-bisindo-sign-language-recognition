@@ -1,0 +1,6 @@
+filename,signer_id,true_label,pred_label,confidence,status,top_3
+signer4_label24_sample7.mp4,4,Label 24,Label 15,93.92%,SALAH,"Label 15 (93.9%), Label 24 (3.8%), Label 21 (0.7%)"
+signer4_label30_sample1.mp4,4,Label 30,Label 30,97.11%,BENAR,"Label 30 (97.1%), Label 22 (0.7%), Label 14 (0.6%)"
+signer4_label11_sample5.mp4,4,Label 11,Label 11,67.98%,BENAR,"Label 11 (68.0%), Label 22 (22.7%), Label 15 (2.6%)"
+signer4_label15_sample3.mp4,4,Label 15,Label 15,85.38%,BENAR,"Label 15 (85.4%), Label 12 (13.5%), Label 10 (0.1%)"
+signer4_label0_sample9.mp4,4,Label 0,Label 12,30.51%,SALAH,"Label 12 (30.5%), Label 0 (13.1%), Label 28 (11.9%)"
